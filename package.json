@@ -27,7 +27,7 @@
     "sherif": "^1.13.0",
     "superjson": "^2.2.6",
     "tsdown": "^0.23.7",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "ws": "^8.23.0"
   },
   "devEngines": {
