@@ -68,52 +68,52 @@ To undo, reboot, or set the masks back to all CPUs (`taskset -a -p -c 0-3 <pid>`
 
 Workload: `GET nested.procedure_1("hello world")` as encoded by the official client; the response carries a `Date`, so the RPC serializer runs on every request.
 
-| Library                       | Version       |       Throughput | Relative     | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
-| :---------------------------- | :------------ | ---------------: | :----------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
-| [oRPC](./benchmarks/rpc-orpc) | 2.0.0-beta.51 | **28,118 req/s** | fastest      |   25,302 – 30,397 |     0.31 ms |     0.86 ms |          35.0 µs |   88 MiB |
-| [tRPC](./benchmarks/rpc-trpc) | 11.28.3       |  **6,976 req/s** | 4.03× slower |     6,555 – 7,532 |     1.11 ms |     5.57 ms |         141.3 µs |  318 MiB |
+| Library                       | Version |       Throughput | Relative     | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
+| :---------------------------- | :------ | ---------------: | :----------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
+| [oRPC](./benchmarks/rpc-orpc) | 2.0.1   | **25,428 req/s** | fastest      |   24,699 – 27,446 |     0.33 ms |     1.08 ms |          37.9 µs |  124 MiB |
+| [tRPC](./benchmarks/rpc-trpc) | 11.28.3 |  **6,968 req/s** | 3.65× slower |     4,889 – 7,479 |     1.10 ms |     6.19 ms |         143.1 µs |  356 MiB |
 
-<sub>2026-11-17 · Median of 10 rounds (fresh server each, order alternated) · 10 connections · 30 s warm-up + 10 s measured · server on CPU 3, load generator on CPUs 1-2.</sub>
+<sub>2026-12-31 · Median of 10 rounds (fresh server each, order alternated) · 10 connections · 30 s warm-up + 10 s measured · server on CPU 3, load generator on CPUs 1-2.</sub>
 
 ### `ws` — RPC over WebSocket
 
 Workload: `nested.procedure_1("hello world")` frames as encoded by the official client, one in flight per connection.
 
-| Library                      | Version       |       Throughput | Relative     | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
-| :--------------------------- | :------------ | ---------------: | :----------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
-| [oRPC](./benchmarks/ws-orpc) | 2.0.0-beta.51 | **27,448 req/s** | fastest      |   26,558 – 29,043 |     0.31 ms |     1.01 ms |          35.4 µs |  115 MiB |
-| [tRPC](./benchmarks/ws-trpc) | 11.28.3       | **21,095 req/s** | 1.30× slower |   18,646 – 23,239 |     0.40 ms |     1.17 ms |          46.7 µs |   84 MiB |
+| Library                      | Version |       Throughput | Relative     | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
+| :--------------------------- | :------ | ---------------: | :----------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
+| [oRPC](./benchmarks/ws-orpc) | 2.0.1   | **24,907 req/s** | fastest      |   22,204 – 27,152 |     0.34 ms |     1.27 ms |          38.5 µs |  149 MiB |
+| [tRPC](./benchmarks/ws-trpc) | 11.28.3 | **18,113 req/s** | 1.38× slower |   15,564 – 20,199 |     0.46 ms |     1.53 ms |          54.3 µs |  117 MiB |
 
-<sub>2026-11-17 · Median of 10 rounds (fresh server each, order alternated) · 10 connections · 30 s warm-up + 10 s measured · server on CPU 3, load generator on CPUs 1-2.</sub>
+<sub>2026-12-31 · Median of 10 rounds (fresh server each, order alternated) · 10 connections · 30 s warm-up + 10 s measured · server on CPU 3, load generator on CPUs 1-2.</sub>
 
 ### `openapi` — OpenAPI (REST) over HTTP
 
 Workload: `GET /nested/procedure_1?who=hello%20world`; the JSON response carries a `Date`.
 
-| Library                           | Version       |       Throughput | Relative                    | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
-| :-------------------------------- | :------------ | ---------------: | :-------------------------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
-| [oRPC](./benchmarks/openapi-orpc) | 2.0.0-beta.51 | **28,167 req/s** | fastest                     |   26,110 – 28,899 |     0.31 ms |     0.89 ms |          34.9 µs |   89 MiB |
-| [Hono](./benchmarks/openapi-hono) | 4.13.19       | **25,410 req/s** | 1.11× slower (within noise) |   20,551 – 27,285 |     0.34 ms |     0.94 ms |          38.4 µs |   94 MiB |
+| Library                           | Version |       Throughput | Relative                    | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
+| :-------------------------------- | :------ | ---------------: | :-------------------------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
+| [oRPC](./benchmarks/openapi-orpc) | 2.0.1   | **25,447 req/s** | fastest                     |   22,001 – 26,301 |     0.33 ms |     1.08 ms |          38.0 µs |  125 MiB |
+| [Hono](./benchmarks/openapi-hono) | 4.13.19 | **23,193 req/s** | 1.10× slower (within noise) |   21,848 – 23,716 |     0.36 ms |     1.20 ms |          42.1 µs |  127 MiB |
 
-<sub>2026-11-17 · Median of 10 rounds (fresh server each, order alternated) · 10 connections · 10 s warm-up + 10 s measured · server on CPU 3, load generator on CPUs 1-2.</sub>
+<sub>2026-12-31 · Median of 10 rounds (fresh server each, order alternated) · 10 connections · 10 s warm-up + 10 s measured · server on CPU 3, load generator on CPUs 1-2.</sub>
 
 ### `typecheck` — Type-checking
 
 Workload: 3,000 procedures in 1,501 routers, plus a typed client call for every procedure; every input uses the same Standard Schema interface.
 
-| Library                             | Version       |  Check time | Relative                    | Range (min – max) | Total time |   Types | Instantiations | Memory used |
-| :---------------------------------- | :------------ | ----------: | :-------------------------- | ----------------: | ---------: | ------: | -------------: | ----------: |
-| [oRPC](./benchmarks/typecheck-orpc) | 2.0.0-beta.51 | **1.591 s** | fastest                     | 1.347 s – 2.127 s |    1.809 s | 204,344 |        775,928 |     241 MiB |
-| [tRPC](./benchmarks/typecheck-trpc) | 11.28.3       | **1.969 s** | 1.24× slower (within noise) | 1.571 s – 2.448 s |    2.127 s | 223,766 |      1,043,234 |     224 MiB |
+| Library                             | Version |  Check time | Relative     | Range (min – max) | Total time |   Types | Instantiations | Memory used |
+| :---------------------------------- | :------ | ----------: | :----------- | ----------------: | ---------: | ------: | -------------: | ----------: |
+| [oRPC](./benchmarks/typecheck-orpc) | 2.0.1   | **0.899 s** | fastest      | 0.784 s – 1.134 s |    1.066 s | 205,874 |        769,987 |     124 MiB |
+| [tRPC](./benchmarks/typecheck-trpc) | 11.28.3 | **1.418 s** | 1.58× slower | 1.200 s – 2.915 s |    1.538 s | 219,193 |      1,038,770 |     133 MiB |
 
-<sub>2026-11-17 · TypeScript 7.0.2, `tsc --singleThreaded` on CPU 3 · median of 30 rounds (order alternated).</sub>
+<sub>2026-12-31 · TypeScript 7.1.2, `tsc --singleThreaded` on CPU 3 · median of 30 rounds (order alternated).</sub>
 
 Run on:
 
 ```
 CPU: Intel(R) Xeon(R) Processor @ 2.10GHz (4 CPUs, no SMT, KVM VM)
-Memory: 16088 MiB
-OS: Ubuntu 24.04.5 LTS (Linux 6.18.44-fc-v553 x64)
+Memory: 16087 MiB
+OS: Ubuntu 24.04.5 LTS (Linux 6.18.44-fc-v5796 x64)
 Node: v26.13.1 (V8 14.6.202.34-node.40)
 pnpm: 12.21.0
 ```

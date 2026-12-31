@@ -179,14 +179,14 @@ importers:
         specifier: ^2.1.9
         version: 2.1.9(hono@4.13.19)
       '@orpc/client':
-        specifier: 2.0.0-beta.51
-        version: 2.0.0-beta.51
+        specifier: 2.0.1
+        version: 2.0.1
       '@orpc/openapi':
-        specifier: 2.0.0-beta.51
-        version: 2.0.0-beta.51
+        specifier: 2.0.1
+        version: 2.0.1
       '@orpc/server':
-        specifier: 2.0.0-beta.51
-        version: 2.0.0-beta.51
+        specifier: 2.0.1
+        version: 2.0.1
       '@trpc/client':
         specifier: 11.28.3
         version: 11.28.3(@trpc/server@11.28.3(@types/ws@8.18.2)(typescript@7.1.2))(typescript@7.1.2)
@@ -462,26 +462,26 @@ packages:
     resolution: {integrity: sha512-846CWyq3Ky5rzcl8Z3S+VT3z6GQSlYD1G/dqbtANu29NUHoCO+W7tOZRK6eA6FjLHnNX0DvP1Mrt2oFBPnkxLw==}
     engines: {node: '>= 12.13.0'}
 
-  '@openapi-spec/downgrader@0.8.0':
-    resolution: {integrity: sha512-QPVfSwd1LkhWrstgJbloRzoaiwyVMw6VwcCyV+ObxFBf8L3MDuPR3vvS0lfcn7r6cYrxsW9PDUh4bD6E9UFHhQ==}
+  '@openapi-spec/downgrader@0.12.0':
+    resolution: {integrity: sha512-pKq2mmL/vMah3nZU0g3lnmxaZr50cBLRiajTvN9lXVslU3fIRcc+kdmqj37ho0zJKZKlOLw+I/3kUm7gPZqXbg==}
 
-  '@openapi-spec/router@0.8.0':
-    resolution: {integrity: sha512-sNWnn2Nfu44Jym2nUCfRb4o/kUaoJvW/hQa2i/aPzxt7a3H2Uyy/U0GSOaKy2WFfvCWIiBYDTuqZc0i9TcdIOA==}
+  '@openapi-spec/router@0.12.0':
+    resolution: {integrity: sha512-u7dQJ3/yKSFXwxbXA+RDGc9JrwGUfq9V515AbvFYDPqN5H6QvQt5cUZiRk8EgWRa+7usdVPCTQ16Odf0cl6tpA==}
 
-  '@openapi-spec/types@0.8.0':
-    resolution: {integrity: sha512-MJGUd1VdG/Ty60uYObP20rnFwrObQOJIGKfBjvSKAgDzTmbKT0gzJabCupwuDu47LbphZWaFtGmZHFYv7B4huQ==}
+  '@openapi-spec/types@0.12.0':
+    resolution: {integrity: sha512-VARuj5ekUW8dmj4oka0/tc4f7I/ONEBKZssiDhZc7DOXnKewMH9YPmyuye3B/igSUN9I1tM5/Zg3bdwgQ5pFpg==}
 
-  '@orpc/client@2.0.0-beta.51':
-    resolution: {integrity: sha512-fjRhakHq9Bz57X58QFTPYb7l7qnBX27ZNrZdUpK0i1jbUsbYXUg0rQA7LjSORrawolZB+/EnYBUYTJDIBUWD5w==}
+  '@orpc/client@2.0.1':
+    resolution: {integrity: sha512-g+lcBIcnl8cuDfmE7bJN6efPJQCHn4Vdb7KdJacmFnMuis0HCV6Pv5xGjX7ThzEtJlMcB05KUuReQSZvWyI19g==}
 
-  '@orpc/contract@2.0.0-beta.51':
-    resolution: {integrity: sha512-XWoIQx0XXHHKqtp95/8yMurCbkMaxjl6x8/UUjdpFEajRPklaWSksM8rJuedu9SC3RP8jBJdd5Ow4s9nUXSUwQ==}
+  '@orpc/contract@2.0.1':
+    resolution: {integrity: sha512-a3U839YdY/NRk1fXDrMQt5oyUIR7u+oO5wkELoxV46rUWpj1utnnkGFtIHe/wAUlOFvy85/n1T2cK37N924vJg==}
 
-  '@orpc/json-schema@2.0.0-beta.51':
-    resolution: {integrity: sha512-6172PrGYegPtGYqbNR+iHdYpkO9NLXPidzwvI5coDvHKCNiwEr27V8vGGoFWnbCao/VhhIqo1a0LFjqUW9Ji5w==}
+  '@orpc/json-schema@2.0.1':
+    resolution: {integrity: sha512-1Cj0jVTRPZKmn9I8URTFwRIr2FtSw1bS50HwqgMa09KfcQJQ37O7CRHBckQNSPwYkg1FSokj/1q4r0Tw/0niZg==}
 
-  '@orpc/openapi@2.0.0-beta.51':
-    resolution: {integrity: sha512-80V1Bt0R2WTvDzp+GWW9ilzZ+EfNrvmm/KkUpTF1ZUs0yN9SdBtvHaEzmSiJ2OWj6qAF+1WbAJy7CD6hiqPV9A==}
+  '@orpc/openapi@2.0.1':
+    resolution: {integrity: sha512-Q8BtonxTuSdm+kwJFDqLJAclhBjx8GWBqS0GJfIl6nw+pxozUTF+ZwCA4zjTD6Hd74dx7La+em96qgbpy/t3SA==}
     peerDependencies:
       '@scalar/api-reference': '>=1.57.2'
       '@types/swagger-ui': '>=5.32.0'
@@ -494,8 +494,8 @@ packages:
       swagger-ui:
         optional: true
 
-  '@orpc/server@2.0.0-beta.51':
-    resolution: {integrity: sha512-oqx4ms5vtmFSEQrMCwjXixgXz5npNsxHIzRAD1mS0BQB70AgbSlV+o6lP6Oz+Ob6HH1wp7q+AMTN7bxkssSaFQ==}
+  '@orpc/server@2.0.1':
+    resolution: {integrity: sha512-MH+RaGbtP6JSbsoXUtGh6edd3pE4eH8jV3VM/JLb6PGShrXR0KJRSN9rRq1VsUiDsqkJ5UsXu+ZvjKo18cQByw==}
     peerDependencies:
       crossws: '>=0.3.4'
       fastify: '>=5.6.1'
@@ -505,8 +505,8 @@ packages:
       fastify:
         optional: true
 
-  '@orpc/shared@2.0.0-beta.51':
-    resolution: {integrity: sha512-fufQa2bhMfzB44Q5LmbbcZbdFBVn03ZtV+8DM723CWUQlDej4eAFmwz80D6cdf4JrhpGXnT0yQtaeDp3woEcSQ==}
+  '@orpc/shared@2.0.1':
+    resolution: {integrity: sha512-if47+OgEVYz9MalHRnhNz5TE5ez3/+Z5O/+B+HQVPHMQNqAxwIfzhykUYkEuupATnoWFpPtfMA64DZATeBq4ug==}
 
   '@oxc-project/types@0.157.0':
     resolution: {integrity: sha512-95iTox1qdt6WGWce3xwNOVayByOfLaYAq+qGPpub6NWbBh9sv0GG3+zyfh9ZBCO/jVu5A0EWI+qQI7g6fevjxg==}
@@ -747,31 +747,31 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@standard-server/aws-lambda@0.16.0':
-    resolution: {integrity: sha512-UDrPHorUJbU3HkT35OCRnacJoX0YDtk0DYY6WegmZSZ6RP2X/En2OYymnYpDlVj6GM9jpWzDq+naarnoqj85KQ==}
+  '@standard-server/aws-lambda@0.17.0':
+    resolution: {integrity: sha512-BsgSI5pTndFw+4dwy3LEAAWns7Gyd/4QP1xTzDNLzvD2j+PrF1USkeBQyZWI4MAnDwwozHdtL+UECul13F/SQw==}
 
-  '@standard-server/core@0.16.0':
-    resolution: {integrity: sha512-5jETsZoqjSuVZh2vV5zfQzcAsl8+6qFZK4tMngk0lm/1u3o2Az36GOjxF24z5grVxrnxSjsLrF+hc9+DwxmwAg==}
+  '@standard-server/core@0.17.0':
+    resolution: {integrity: sha512-gog26BrG+rxLgsrQzy5HEvs5x3dDfA0auoLG6idMLSsxs6EwFFFJTkG1QRUHz1sqBoVIqv66y8hxyVf4C7hE4g==}
 
-  '@standard-server/fastify@0.16.0':
-    resolution: {integrity: sha512-bRzghigLkz8AqcssNHfoW8AYtzoZFiNCZfeD7cLxgclV9obj69NiyutSrekpiyHveLG3Mt+TaJK/h/NQ7PJF7Q==}
+  '@standard-server/fastify@0.17.0':
+    resolution: {integrity: sha512-3SKL5VJqNBkBPHwOGzfq62YxUehv/NqqTMfLQXSj+uJe5aGuNJPSpqg6ZbBWu8u5Cpkba6sTZfohBD88RIGcjw==}
     peerDependencies:
       fastify: '>=5.6.1'
     peerDependenciesMeta:
       fastify:
         optional: true
 
-  '@standard-server/fetch@0.16.0':
-    resolution: {integrity: sha512-oacHxCfyYsc1ooPwvaSRXSivGjm4xVuHXBN03Q1z9uVKuX583FSqmKAaRsh4VjYzIwMep8Ng8mBTZ8xQ7YusQQ==}
+  '@standard-server/fetch@0.17.0':
+    resolution: {integrity: sha512-6+LCtenmZJnw0LfA6mOzdzYlbg8QhQsKJZQ+Mzmx0CHsEknwdmvLJVEV6gqqBi61V7IuK3hOuKu1G86kYFpa6A==}
 
-  '@standard-server/node@0.16.0':
-    resolution: {integrity: sha512-ljI9z+3DZSUR3FcJx5w7aEA3rNroDsf8lFCV3MgG5I4Lh+ZfOiHz9/dxeGvxrlH2h+ZXSXv7Co69J5FHNre6SQ==}
+  '@standard-server/node@0.17.0':
+    resolution: {integrity: sha512-flti+azYXazjbpF5PXCDIoLTYKD0g9Y89EHcGvMFGKrHpE+AGJbvXRGgqGZ+XSFNWTGH1EG7Uk0hyU8K08U3Mw==}
 
-  '@standard-server/peer@0.16.0':
-    resolution: {integrity: sha512-EGUuLbTpa4XvRRqoncpuv09q1t02TMplejN8qGEAVvm+AmdjjAfZz5NqLifKcw+PCwxnoBVb/HOKKDDbOCfN1w==}
+  '@standard-server/peer@0.17.0':
+    resolution: {integrity: sha512-0Nw2JKhPtcOFChdmd1lPL+BdD6ZcL6tpiYSlnbeLu3bPDrmWV7zQdRMNf4NLZw5mXYJWlT0mqblBJ1WQ0Ekkiw==}
 
-  '@standard-server/shared@0.16.0':
-    resolution: {integrity: sha512-biBTEcL1dbAOW8ou5DorzWNPmMZyXmu9CpxHd724RbrKvqo91fpzrJrS8QoyGUIr7hbgR8xHqejL6GYM6za6Dw==}
+  '@standard-server/shared@0.17.0':
+    resolution: {integrity: sha512-26GLYCdLK7rvvJVn1D7kQblAIveD7YCYSfA7yrYBTYDpy+ZHCwNdw8JdH90un0DwgbbWptWZlNbTcFkXpfy4Uw==}
 
   '@szmarczak/http-timer@1.1.2':
     resolution: {integrity: sha512-XIB2XbzHTN6ieIjfIMV9hlVcfPU26s2vafYWQcZHWXHOxiaRZYEDKEwdl129Zyg50+foYV2jCgtrqSA6qNuNSA==}
@@ -1397,8 +1397,8 @@ packages:
   convert-source-map@1.9.0:
     resolution: {integrity: sha512-ASFBup0Mz1uyiIjANan1jzLQami9z1PoYSZCiiYW2FczPbenXc45FZdBZLzOT+r6+iciuEModtmCti+hjaAk0A==}
 
-  cookie@2.0.1:
-    resolution: {integrity: sha512-yuToqVvRrj6pfDXREyQAAv8SkAEk/8GS3jQRTiUMm66TVtBYmqQeoEjL2Lmq8Rpo6271vH76InTChTitEAm65w==}
+  cookie@2.0.2:
+    resolution: {integrity: sha512-SL0cVuEdETEp7pN0FuZb01toc3vnODEfVUCooxG1SJN0yIirh7JMb9X9bvfCFf0vzzbT68RdbKDHYTiWy7a7iw==}
     engines: {node: '>=22'}
 
   copy-anything@4.1.0:
@@ -3919,71 +3919,71 @@ snapshots:
       abort-controller: 3.0.0
       sonic-boom: 1.4.1
 
-  '@openapi-spec/downgrader@0.8.0':
+  '@openapi-spec/downgrader@0.12.0':
     dependencies:
-      '@openapi-spec/types': 0.8.0
+      '@openapi-spec/types': 0.12.0
 
-  '@openapi-spec/router@0.8.0': {}
+  '@openapi-spec/router@0.12.0': {}
 
-  '@openapi-spec/types@0.8.0': {}
+  '@openapi-spec/types@0.12.0': {}
 
-  '@orpc/client@2.0.0-beta.51':
+  '@orpc/client@2.0.1':
     dependencies:
-      '@orpc/shared': 2.0.0-beta.51
-      '@standard-server/core': 0.16.0
-      '@standard-server/fetch': 0.16.0
-      '@standard-server/peer': 0.16.0
+      '@orpc/shared': 2.0.1
+      '@standard-server/core': 0.17.0
+      '@standard-server/fetch': 0.17.0
+      '@standard-server/peer': 0.17.0
 
-  '@orpc/contract@2.0.0-beta.51':
+  '@orpc/contract@2.0.1':
     dependencies:
-      '@orpc/client': 2.0.0-beta.51
-      '@orpc/shared': 2.0.0-beta.51
+      '@orpc/client': 2.0.1
+      '@orpc/shared': 2.0.1
       '@standard-schema/spec': 1.1.0
 
-  '@orpc/json-schema@2.0.0-beta.51':
+  '@orpc/json-schema@2.0.1':
     dependencies:
-      '@openapi-spec/types': 0.8.0
-      '@orpc/client': 2.0.0-beta.51
-      '@orpc/contract': 2.0.0-beta.51
-      '@orpc/server': 2.0.0-beta.51
-      '@orpc/shared': 2.0.0-beta.51
+      '@openapi-spec/types': 0.12.0
+      '@orpc/client': 2.0.1
+      '@orpc/contract': 2.0.1
+      '@orpc/server': 2.0.1
+      '@orpc/shared': 2.0.1
       '@standard-schema/spec': 1.1.0
     transitivePeerDependencies:
       - crossws
       - fastify
 
-  '@orpc/openapi@2.0.0-beta.51':
+  '@orpc/openapi@2.0.1':
     dependencies:
-      '@openapi-spec/downgrader': 0.8.0
-      '@openapi-spec/router': 0.8.0
-      '@openapi-spec/types': 0.8.0
-      '@orpc/client': 2.0.0-beta.51
-      '@orpc/contract': 2.0.0-beta.51
-      '@orpc/json-schema': 2.0.0-beta.51
-      '@orpc/server': 2.0.0-beta.51
-      '@orpc/shared': 2.0.0-beta.51
-      '@standard-server/core': 0.16.0
-      '@standard-server/fetch': 0.16.0
+      '@openapi-spec/downgrader': 0.12.0
+      '@openapi-spec/router': 0.12.0
+      '@openapi-spec/types': 0.12.0
+      '@orpc/client': 2.0.1
+      '@orpc/contract': 2.0.1
+      '@orpc/json-schema': 2.0.1
+      '@orpc/server': 2.0.1
+      '@orpc/shared': 2.0.1
+      '@standard-server/core': 0.17.0
+      '@standard-server/fetch': 0.17.0
     transitivePeerDependencies:
       - crossws
       - fastify
 
-  '@orpc/server@2.0.0-beta.51':
+  '@orpc/server@2.0.1':
     dependencies:
-      '@orpc/client': 2.0.0-beta.51
-      '@orpc/contract': 2.0.0-beta.51
-      '@orpc/shared': 2.0.0-beta.51
-      '@standard-server/aws-lambda': 0.16.0
-      '@standard-server/core': 0.16.0
-      '@standard-server/fastify': 0.16.0
-      '@standard-server/fetch': 0.16.0
-      '@standard-server/node': 0.16.0
-      '@standard-server/peer': 0.16.0
-      cookie: 2.0.1
+      '@orpc/client': 2.0.1
+      '@orpc/contract': 2.0.1
+      '@orpc/shared': 2.0.1
+      '@standard-server/aws-lambda': 0.17.0
+      '@standard-server/core': 0.17.0
+      '@standard-server/fastify': 0.17.0
+      '@standard-server/fetch': 0.17.0
+      '@standard-server/node': 0.17.0
+      '@standard-server/peer': 0.17.0
+      cookie: 2.0.2
 
-  '@orpc/shared@2.0.0-beta.51':
+  '@orpc/shared@2.0.1':
     dependencies:
-      '@standard-server/shared': 0.16.0
+      '@standard-server/shared': 0.17.0
       type-fest: 5.10.0
 
   '@oxc-project/types@0.157.0': {}
@@ -4107,39 +4107,39 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@standard-server/aws-lambda@0.16.0':
+  '@standard-server/aws-lambda@0.17.0':
     dependencies:
-      '@standard-server/core': 0.16.0
-      '@standard-server/fetch': 0.16.0
-      '@standard-server/node': 0.16.0
-      '@standard-server/shared': 0.16.0
+      '@standard-server/core': 0.17.0
+      '@standard-server/fetch': 0.17.0
+      '@standard-server/node': 0.17.0
+      '@standard-server/shared': 0.17.0
 
-  '@standard-server/core@0.16.0':
+  '@standard-server/core@0.17.0':
     dependencies:
-      '@standard-server/shared': 0.16.0
+      '@standard-server/shared': 0.17.0
 
-  '@standard-server/fastify@0.16.0':
+  '@standard-server/fastify@0.17.0':
     dependencies:
-      '@standard-server/core': 0.16.0
-      '@standard-server/node': 0.16.0
+      '@standard-server/core': 0.17.0
+      '@standard-server/node': 0.17.0
 
-  '@standard-server/fetch@0.16.0':
+  '@standard-server/fetch@0.17.0':
     dependencies:
-      '@standard-server/core': 0.16.0
-      '@standard-server/shared': 0.16.0
+      '@standard-server/core': 0.17.0
+      '@standard-server/shared': 0.17.0
 
-  '@standard-server/node@0.16.0':
+  '@standard-server/node@0.17.0':
     dependencies:
-      '@standard-server/core': 0.16.0
-      '@standard-server/fetch': 0.16.0
-      '@standard-server/shared': 0.16.0
+      '@standard-server/core': 0.17.0
+      '@standard-server/fetch': 0.17.0
+      '@standard-server/shared': 0.17.0
 
-  '@standard-server/peer@0.16.0':
+  '@standard-server/peer@0.17.0':
     dependencies:
-      '@standard-server/core': 0.16.0
-      '@standard-server/shared': 0.16.0
+      '@standard-server/core': 0.17.0
+      '@standard-server/shared': 0.17.0
 
-  '@standard-server/shared@0.16.0': {}
+  '@standard-server/shared@0.17.0': {}
 
   '@szmarczak/http-timer@1.1.2':
     dependencies:
@@ -4814,7 +4814,7 @@ snapshots:
 
   convert-source-map@1.9.0: {}
 
-  cookie@2.0.1: {}
+  cookie@2.0.2: {}
 
   copy-anything@4.1.0: {}
 
