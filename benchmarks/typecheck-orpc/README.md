@@ -17,87 +17,87 @@ Committed results come from `pnpm bench typecheck` at the repository root, which
 
 <!-- result:start -->
 
-oRPC 2.0.0-beta.51 — 2026-11-17 (@orpc/server@2.0.0-beta.51, @orpc/client@2.0.0-beta.51, typescript@7.0.2)
+oRPC 2.0.1 — 2026-12-31 (@orpc/server@2.0.1, @orpc/client@2.0.1, typescript@7.1.2)
 
 | Metric                 | Result                                         |
 | :--------------------- | :--------------------------------------------- |
-| Check time             | **1.591 s** (median; rounds 1.347 s – 2.127 s) |
-| Total time             | 1.809 s (process wall time 2.465 s)            |
-| Types / instantiations | 204,344 / 775,928                              |
-| Memory used            | 241 MiB                                        |
+| Check time             | **0.899 s** (median; rounds 0.784 s – 1.134 s) |
+| Total time             | 1.066 s (process wall time 1.398 s)            |
+| Types / instantiations | 205,874 / 769,987                              |
+| Memory used            | 124 MiB                                        |
 
 <details>
 <summary>Per-round results and full diagnostics</summary>
 
 | Round | Check time | Total time | Wall time |
 | ----: | ---------: | ---------: | --------: |
-|     1 |    2.127 s |    2.337 s |   3.051 s |
-|     2 |    1.367 s |    1.565 s |   2.238 s |
-|     3 |    1.670 s |    1.920 s |   2.604 s |
-|     4 |    1.855 s |    2.090 s |   2.725 s |
-|     5 |    1.631 s |    1.850 s |   2.477 s |
-|     6 |    1.572 s |    1.792 s |   2.573 s |
-|     7 |    1.699 s |    1.909 s |   2.547 s |
-|     8 |    1.757 s |    1.992 s |   2.618 s |
-|     9 |    1.588 s |    1.792 s |   2.412 s |
-|    10 |    1.588 s |    1.824 s |   2.393 s |
-|    11 |    1.513 s |    1.719 s |   2.405 s |
-|    12 |    1.593 s |    1.807 s |   2.447 s |
-|    13 |    1.448 s |    1.681 s |   2.400 s |
-|    14 |    1.491 s |    1.706 s |   2.336 s |
-|    15 |    1.586 s |    1.784 s |   2.341 s |
-|    16 |    1.529 s |    1.737 s |   2.285 s |
-|    17 |    1.606 s |    1.811 s |   2.613 s |
-|    18 |    1.595 s |    1.817 s |   2.449 s |
-|    19 |    1.483 s |    1.696 s |   2.313 s |
-|    20 |    1.549 s |    1.767 s |   2.374 s |
-|    21 |    1.347 s |    1.529 s |   2.315 s |
-|    22 |    1.894 s |    2.112 s |   2.952 s |
-|    23 |    1.531 s |    1.727 s |   2.452 s |
-|    24 |    1.743 s |    1.980 s |   2.594 s |
-|    25 |    1.743 s |    1.913 s |   2.665 s |
-|    26 |    1.576 s |    1.796 s |   2.698 s |
-|    27 |    1.743 s |    1.966 s |   2.827 s |
-|    28 |    1.680 s |    1.923 s |   2.560 s |
-|    29 |    1.722 s |    1.935 s |   2.615 s |
-|    30 |    1.475 s |    1.705 s |   2.403 s |
+|     1 |    0.784 s |    0.936 s |   1.346 s |
+|     2 |    0.891 s |    1.048 s |   1.379 s |
+|     3 |    0.828 s |    0.971 s |   1.287 s |
+|     4 |    0.900 s |    1.070 s |   1.388 s |
+|     5 |    0.905 s |    1.076 s |   1.404 s |
+|     6 |    1.134 s |    1.344 s |   1.746 s |
+|     7 |    0.887 s |    1.050 s |   1.390 s |
+|     8 |    0.936 s |    1.136 s |   1.464 s |
+|     9 |    0.834 s |    0.984 s |   1.307 s |
+|    10 |    0.894 s |    1.060 s |   1.377 s |
+|    11 |    0.937 s |    1.091 s |   1.443 s |
+|    12 |    0.911 s |    1.078 s |   1.397 s |
+|    13 |    0.925 s |    1.084 s |   1.411 s |
+|    14 |    0.882 s |    1.032 s |   1.399 s |
+|    15 |    0.868 s |    1.038 s |   1.370 s |
+|    16 |    0.886 s |    1.056 s |   1.382 s |
+|    17 |    0.875 s |    1.036 s |   1.396 s |
+|    18 |    0.894 s |    1.051 s |   1.386 s |
+|    19 |    0.806 s |    0.990 s |   1.337 s |
+|    20 |    1.021 s |    1.181 s |   1.631 s |
+|    21 |    0.942 s |    1.105 s |   1.429 s |
+|    22 |    1.089 s |    1.256 s |   1.696 s |
+|    23 |    1.021 s |    1.185 s |   1.519 s |
+|    24 |    0.926 s |    1.082 s |   1.422 s |
+|    25 |    0.896 s |    1.050 s |   1.403 s |
+|    26 |    0.851 s |    1.011 s |   1.340 s |
+|    27 |    0.944 s |    1.113 s |   1.466 s |
+|    28 |    0.950 s |    1.116 s |   1.458 s |
+|    29 |    0.911 s |    1.101 s |   1.430 s |
+|    30 |    0.897 s |    1.061 s |   1.396 s |
 
 Median of each `--extendedDiagnostics` value:
 
 ```
-Files:                 1,421
-Lines:                47,171
-Identifiers:          87,720
-Symbols:             394,435
-Types:               204,344
-Instantiations:      775,928
-Memory used:        247,157K
-Memory allocs:     2,223,401
-Config time:          0.003s
-Parse time:           0.157s
-Bind time:            0.045s
-Check time:           1.591s
-Emit time:            0.003s
-Total time:           1.809s
+Files:                 1,429
+Lines:                47,548
+Identifiers:          88,227
+Symbols:             186,856
+Types:               205,874
+Instantiations:      769,987
+Memory used:        126,934K
+Memory allocs:     1,589,846
+Config time:          0.004s
+Parse time:           0.110s
+Bind time:            0.047s
+Check time:           0.899s
+Emit time:            0.000s
+Total time:           1.066s
 ```
 
 </details>
 
 The whole `typecheck` group, measured in the same session:
 
-| Library                       | Version       |  Check time | Relative                    | Range (min – max) | Total time |   Types | Instantiations | Memory used |
-| :---------------------------- | :------------ | ----------: | :-------------------------- | ----------------: | ---------: | ------: | -------------: | ----------: |
-| [**oRPC**](../typecheck-orpc) | 2.0.0-beta.51 | **1.591 s** | fastest                     | 1.347 s – 2.127 s |    1.809 s | 204,344 |        775,928 |     241 MiB |
-| [tRPC](../typecheck-trpc)     | 11.28.3       | **1.969 s** | 1.24× slower (within noise) | 1.571 s – 2.448 s |    2.127 s | 223,766 |      1,043,234 |     224 MiB |
+| Library                       | Version |  Check time | Relative     | Range (min – max) | Total time |   Types | Instantiations | Memory used |
+| :---------------------------- | :------ | ----------: | :----------- | ----------------: | ---------: | ------: | -------------: | ----------: |
+| [**oRPC**](../typecheck-orpc) | 2.0.1   | **0.899 s** | fastest      | 0.784 s – 1.134 s |    1.066 s | 205,874 |        769,987 |     124 MiB |
+| [tRPC](../typecheck-trpc)     | 11.28.3 | **1.418 s** | 1.58× slower | 1.200 s – 2.915 s |    1.538 s | 219,193 |      1,038,770 |     133 MiB |
 
-<sub>TypeScript 7.0.2, `tsc --singleThreaded` on CPU 3 · median of 30 rounds (order alternated).</sub>
+<sub>TypeScript 7.1.2, `tsc --singleThreaded` on CPU 3 · median of 30 rounds (order alternated).</sub>
 
 Run on:
 
 ```
 CPU: Intel(R) Xeon(R) Processor @ 2.10GHz (4 CPUs, no SMT, KVM VM)
-Memory: 16088 MiB
-OS: Ubuntu 24.04.5 LTS (Linux 6.18.44-fc-v553 x64)
+Memory: 16087 MiB
+OS: Ubuntu 24.04.5 LTS (Linux 6.18.44-fc-v5796 x64)
 Node: v26.13.1 (V8 14.6.202.34-node.40)
 pnpm: 12.21.0
 ```

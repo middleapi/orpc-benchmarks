@@ -17,32 +17,32 @@ Committed results come from `pnpm bench rpc` at the repository root, which measu
 
 <!-- result:start -->
 
-oRPC 2.0.0-beta.51 — 2026-11-17 (@orpc/server@2.0.0-beta.51, @orpc/client@2.0.0-beta.51)
+oRPC 2.0.1 — 2026-12-31 (@orpc/server@2.0.1, @orpc/client@2.0.1)
 
 | Metric        | Result                                                                 |
 | :------------ | :--------------------------------------------------------------------- |
-| Throughput    | **28,118 req/s** (median; rounds 25,302 – 30,397, CV 5.6%)             |
-| Latency       | p50 0.31 ms · p90 0.55 ms · p99 0.86 ms · p99.9 2.34 ms · mean 0.36 ms |
-| Server CPU    | 35.0 µs per request (98% of one core)                                  |
-| Server memory | 88 MiB peak RSS (88 MiB average under load)                            |
+| Throughput    | **25,428 req/s** (median; rounds 24,699 – 27,446, CV 3.1%)             |
+| Latency       | p50 0.33 ms · p90 0.66 ms · p99 1.08 ms · p99.9 1.75 ms · mean 0.39 ms |
+| Server CPU    | 37.9 µs per request (96% of one core)                                  |
+| Server memory | 124 MiB peak RSS (124 MiB average under load)                          |
 
 <details>
 <summary>Per-round results, request and response</summary>
 
 Drift: throughput change from the first to the second half of the measurement window. A server still warming up rises in nearly every round.
 
-| Round |  Req/s |  Drift |     p50 |     p99 |     Max | Server CPU | CPU / req | Peak RSS | Steal | Load gen CPU |
-| ----: | -----: | -----: | ------: | ------: | ------: | ---------: | --------: | -------: | ----: | -----------: |
-|     1 | 25,302 | +15.5% | 0.34 ms | 1.08 ms | 8.98 ms |        97% |   38.5 µs |   89 MiB |  1.4% |          41% |
-|     2 | 26,090 |  -3.8% | 0.34 ms | 0.94 ms | 10.1 ms |        98% |   37.6 µs |   87 MiB |  0.7% |          43% |
-|     3 | 27,480 |  -0.5% | 0.31 ms | 0.90 ms | 4.95 ms |        98% |   35.5 µs |   86 MiB |  1.3% |          42% |
-|     4 | 25,745 |  -3.5% | 0.33 ms | 1.01 ms | 14.9 ms |        98% |   37.9 µs |   88 MiB |  1.2% |          41% |
-|     5 | 28,536 |  -5.1% | 0.30 ms | 0.86 ms | 8.88 ms |        98% |   34.3 µs |   87 MiB |  1.3% |          42% |
-|     6 | 28,308 |  +1.4% | 0.31 ms | 0.87 ms | 5.48 ms |        98% |   34.6 µs |   89 MiB |  0.8% |          44% |
-|     7 | 28,315 |  +5.7% | 0.31 ms | 0.84 ms | 7.15 ms |        98% |   34.5 µs |   87 MiB |  1.2% |          43% |
-|     8 | 28,255 |  -3.2% | 0.31 ms | 0.84 ms | 6.33 ms |        98% |   34.8 µs |   91 MiB |  0.8% |          43% |
-|     9 | 30,397 |  +8.7% | 0.30 ms | 0.80 ms | 4.77 ms |        98% |   32.2 µs |   89 MiB |  1.0% |          43% |
-|    10 | 27,981 |  -1.1% | 0.31 ms | 0.85 ms | 10.5 ms |        98% |   35.2 µs |   85 MiB |  0.7% |          42% |
+| Round |  Req/s | Drift |     p50 |     p99 |     Max | Server CPU | CPU / req | Peak RSS | Steal | Load gen CPU |
+| ----: | -----: | ----: | ------: | ------: | ------: | ---------: | --------: | -------: | ----: | -----------: |
+|     1 | 25,823 | -0.8% | 0.33 ms | 1.07 ms | 6.40 ms |        96% |   37.2 µs |  121 MiB |  0.5% |          44% |
+|     2 | 24,720 | +3.9% | 0.34 ms | 1.15 ms | 8.45 ms |        96% |   39.0 µs |  121 MiB |  0.4% |          44% |
+|     3 | 25,338 | -5.4% | 0.33 ms | 1.07 ms | 11.7 ms |        96% |   38.0 µs |  116 MiB |  0.3% |          44% |
+|     4 | 25,490 | +3.7% | 0.33 ms | 1.10 ms | 5.86 ms |        97% |   38.1 µs |  123 MiB |  0.5% |          44% |
+|     5 | 24,699 | -3.3% | 0.33 ms | 1.17 ms | 12.1 ms |        94% |   38.3 µs |  125 MiB |  0.7% |          44% |
+|     6 | 25,650 | +0.7% | 0.33 ms | 1.07 ms | 5.04 ms |        96% |   37.5 µs |  124 MiB |  0.7% |          45% |
+|     7 | 26,182 | -2.4% | 0.32 ms | 1.03 ms | 6.53 ms |        97% |   36.9 µs |  124 MiB |  0.3% |          44% |
+|     8 | 25,059 | +7.0% | 0.34 ms | 1.15 ms | 3.84 ms |        96% |   38.5 µs |  127 MiB |  0.1% |          43% |
+|     9 | 27,446 | -2.4% | 0.32 ms | 0.88 ms | 3.50 ms |        99% |   36.0 µs |  120 MiB |  0.0% |          44% |
+|    10 | 25,367 | -2.1% | 0.33 ms | 1.09 ms | 4.94 ms |        96% |   37.9 µs |  126 MiB |  0.2% |          46% |
 
 Request (plus a `host` header):
 
@@ -55,33 +55,33 @@ accept: */*
 Response:
 
 ```
-{"json":{"name":"nested/procedure_1","date":"2026-11-17T14:32:11.538Z","input":"hello world"},"meta":[["date","date"]]}
+{"json":{"name":"nested/procedure_1","date":"2026-12-31T10:15:38.213Z","input":"hello world"},"meta":[["date","date"]]}
 ```
 
 </details>
 
 The whole `rpc` group, measured in the same session:
 
-| Library                 | Version       |       Throughput | Relative     | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
-| :---------------------- | :------------ | ---------------: | :----------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
-| [**oRPC**](../rpc-orpc) | 2.0.0-beta.51 | **28,118 req/s** | fastest      |   25,302 – 30,397 |     0.31 ms |     0.86 ms |          35.0 µs |   88 MiB |
-| [tRPC](../rpc-trpc)     | 11.28.3       |  **6,976 req/s** | 4.03× slower |     6,555 – 7,532 |     1.11 ms |     5.57 ms |         141.3 µs |  318 MiB |
+| Library                 | Version |       Throughput | Relative     | Range (min – max) | Latency p50 | Latency p99 | Server CPU / req | Peak RSS |
+| :---------------------- | :------ | ---------------: | :----------- | ----------------: | ----------: | ----------: | ---------------: | -------: |
+| [**oRPC**](../rpc-orpc) | 2.0.1   | **25,428 req/s** | fastest      |   24,699 – 27,446 |     0.33 ms |     1.08 ms |          37.9 µs |  124 MiB |
+| [tRPC](../rpc-trpc)     | 11.28.3 |  **6,968 req/s** | 3.65× slower |     4,889 – 7,479 |     1.10 ms |     6.19 ms |         143.1 µs |  356 MiB |
 
 <sub>Median of 10 rounds (fresh server each, order alternated) · 10 connections · 30 s warm-up + 10 s measured · server on CPU 3, load generator on CPUs 1-2.</sub>
 
 Clinic.js Doctor profile from `pnpm bench:profile`, under the same load ([full report](./.clinic/report.clinic-doctor.html), [view in browser](https://htmlpreview.github.io/?https://github.com/middleapi/orpc-benchmarks/blob/main/benchmarks/rpc-orpc/.clinic/report.clinic-doctor.html)); it is a single round, so compare behaviour, not throughput:
 
-- CPU usage: 98% on average
-- Memory (RSS): 80 MiB – 97 MiB
-- Event loop delay: 0.06 ms on average (max 13.8 ms)
+- CPU usage: 96% on average
+- Memory (RSS): 108 MiB – 133 MiB
+- Event loop delay: 0.06 ms on average (max 16.9 ms)
 - Detected issues: event loop utilization (performance; expected: the load keeps the server saturated)
 
 Run on:
 
 ```
 CPU: Intel(R) Xeon(R) Processor @ 2.10GHz (4 CPUs, no SMT, KVM VM)
-Memory: 16088 MiB
-OS: Ubuntu 24.04.5 LTS (Linux 6.18.44-fc-v553 x64)
+Memory: 16087 MiB
+OS: Ubuntu 24.04.5 LTS (Linux 6.18.44-fc-v5796 x64)
 Node: v26.13.1 (V8 14.6.202.34-node.40)
 pnpm: 12.21.0
 ```
